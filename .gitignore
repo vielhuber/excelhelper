@@ -1,9 +1,7 @@
 /.idea/
-/composer.lock
 /vendor/
 /tests/test.xlsx
 /node_modules/
-/package-lock.json
 /tests/~$*.xlsx
 /.phpunit.result.cache
 /.phpunit.cache
